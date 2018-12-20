@@ -8,7 +8,7 @@
 # 2.框架介绍
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;首先来看一下美团分布式框架的部署模式，为方便理解如下是一个简单的架构图：紫色方块是注册中心[OCTO-NS](https://github.com/Meituan-Dianping/octo-ns)，各节点不直接与注册中心服务交互，而是与本地Agent交互来进行服务注册发现，减少网络延迟和对注册中心的压力。绿色方块是监控跟踪服务，Dorado开源版本使用[Cat](https://github.com/dianping/cat)作为监控上报。说明一下，这里是以美团开源组件的应用作为示例，OCTO-NS(MNS)和Cat均是Dorado的扩展支持模块。
 
-![ServiceArchitecture](https://github.com/Meituan-Dianping/octo-rpc/tree/master/dorado/dorado-doc/img/ServiceArchitecture.svg)
+![ServiceArchitecture](https://github.com/Meituan-Dianping/octo-rpc/blob/master/dorado/dorado-doc/img/ServiceArchitecture.svg)
 
    简单介绍下Dorado端对端交互机制：
 
