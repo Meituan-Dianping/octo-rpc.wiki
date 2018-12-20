@@ -218,7 +218,7 @@
 
 
 # 5. 联系我们
-- Email: it_octo@meituan.com
+- Email: octo@meituan.com
 - Issues: [Issues](https://github.com/Meituan-Dianping/octo-rpc/issues)
                              
 
