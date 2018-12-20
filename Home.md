@@ -11,7 +11,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;对服务开发者, MTransport 屏蔽了底层网络通信细节, 从而更专注于业务自身逻辑实现。支持不同语言版本的代码实现, 保持通信协议的一致性，支持服务注册、服务发现、异步通信、负载均衡等丰富的服务治理功能。
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;框架详细介绍如下：
-- [Dorado介绍（Java）](DoradoIntroduce.md)
+- [Dorado介绍（Java）](Dorado通信框架介绍)
 - [Whale介绍（C\C++)](WhaleIntroduce.md)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;希望和各位同行共同打造一款企业级高可用、高可靠的微服务RPC通信基础框架产品，欢迎大家共建。
