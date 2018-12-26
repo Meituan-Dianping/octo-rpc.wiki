@@ -220,6 +220,6 @@
 
 
 # 5. 联系我们
-- Email: octo@meituan.com
+- Email: inf.octo.os@meituan.com
 - Issues: [Issues](https://github.com/Meituan-Dianping/octo-rpc/issues)
                            
