@@ -23,5 +23,5 @@
 ### 联系我们
 期待您对octo-rpc的建议和意见！
 
-- Mail: octo@meituan.com
+- Mail: inf.octo.os@meituan.com
 - Issues: [Issues](https://github.com/Meituan-Dianping/octo-rpc/issues)
