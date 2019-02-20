@@ -12,7 +12,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;框架详细介绍如下：
 - [Dorado介绍（Java）](OCTO-Dorado通信框架介绍)
-- [Whale介绍（C\C++)](WhaleIntroduce.md)
+- [Whale介绍（C\C++)](https://github.com/Meituan-Dianping/octo-rpc/blob/master/whale/README.md)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;希望和各位同行共同打造一款企业级高可用、高可靠的微服务RPC通信基础框架产品，欢迎大家共建。
 
